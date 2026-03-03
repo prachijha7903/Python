@@ -1,0 +1,42 @@
+# taking user input
+a = input("First number: ")
+b = input("Second number: ")
+
+# converting input to float and adding
+res = float(a) + float(b)
+
+print(res)
+print("Hare Krsna")
+print('Keshav Mishra')
+
+rating = 4.74
+is_passed = True
+a = 5
+name = 'Madhav Sharma'
+fruits_list = ['Apple','Banana','Kiwi'];
+my_complex_number = 4 + 5j
+
+
+print(my_complex_number, type(my_complex_number))
+print(rating)
+print(is_passed, type(is_passed))
+print(rating, type(rating))
+print(my_complex_number, type(my_complex_number))
+print(fruits_list, type(fruits_list))
+print(name, type(name))
+
+x = 5 
+y = 3
+
+#This is a comment'
+
+'''
+This is 
+multiline Comment
+'''
+print(x+y)
+print(x*y)
+print(x%y)
+print(x/y)
+print(x//y)        #Gives only quoteint 
+print(x**y)
